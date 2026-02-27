@@ -1,0 +1,44 @@
+body{
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(226, 233, 233);
+}
+.card{
+    height:300px;
+    width:450px;
+    background-color: rgb(235, 223, 154) ;
+    border: 2px solid rgb(46, 3, 13);
+    border-radius: 5px;
+    text-align: center;
+    justify-content: center;
+    align-content: center;
+}
+.title{
+    color: rgb(92, 67, 6);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.box{
+    display:flex;
+    gap:25px;
+    justify-content: center;
+    align-content: center;
+    color: rgb(81, 9, 9);
+}
+.inputbox{
+    height:15px;
+    width:40px;
+    padding:5px;
+    border:2px solid rgb(92, 67, 6);
+    border-radius: 2px;
+}
+.btn{
+    margin-top: 10px;
+    padding:10px;
+    background-color: green;
+    color: rgb(237, 226, 226);
+    font-weight: bold;
+    border:2px solid rgb(92, 67, 6);
+    border-radius: 10px;
+}

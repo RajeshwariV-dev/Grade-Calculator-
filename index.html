@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="GradeCalculator" desc="Average GradeCalculator">
+    <title>Simple Grade Calculator with Conditional Statements</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+     <div class="card">
+        <h2 class="title">Grade Calculator</h2>
+
+        <h4 style="font-family: cursive; color: rgb(120, 13, 13);">Enter your 5 subjects marks below:</h4>
+        <div class="box">
+             <div>Maths
+                <input id="math" class="inputbox" type="text" pattern="[0-9]{2}" maxlength="2">
+             </div>    
+             <div>English
+               <input id="english" class="inputbox" type="text" pattern="[0-9]{2}" maxlength="2">
+             </div>    
+             <div>Tamil
+                <input id="tamil" class="inputbox" type="text" pattern="[0-9]{2}" maxlength="2">
+             </div>    
+             <div>Science
+                <input  id="science" class="inputbox" type="text" pattern="[0-9]{2}" maxlength="2">
+             </div>    
+             <div>SocialScience
+                <input  id="social" class="inputbox" type="text" pattern="[0-9]{2}" maxlength="2"  >
+             </div>    
+            
+          
+        </div>  
+         <button onclick="calculate()" class="btn">Calculate</button>
+     </div>
+    <script src="script.js"></script>
+</body>
+</html>
